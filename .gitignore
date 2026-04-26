@@ -1,0 +1,20 @@
+# Synopsys VCS build artifacts
+simv
+simv.daidir/
+csrc/
+ucli.key
+*.log
+*.key
+DVEfiles/
+AN.DB/
+
+# Waveforms (large, regenerable)
+*.vpd
+*.fsdb
+*.vcd
+novas.*
+verdiLog/
+
+# OS
+.DS_Store
+Thumbs.db
