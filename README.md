@@ -49,10 +49,12 @@ make clean     # wipe build artifacts
 - [x] Waveform screenshot (see `screenshots/` folder)
 ---
 
+---
+
 ## Screenshots
 
 ### Waveform (DVE)
-![Waveform](waveform.png)
+![Waveform](HW4_Waveform.png)
 
 ### Simulation log output
-![Simulation log](sim_log.png)
+![Simulation log](HW4_log.png)
