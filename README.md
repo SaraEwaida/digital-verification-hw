@@ -39,7 +39,7 @@ make clean     # wipe build artifacts
 - 6 reads from the same addresses, in **reverse order**
 - Self-checking compares observed `data_out` with `{parity, data_in}` expected
 - Read/write same-cycle violation prevented by interface assertion `ASSERT_NO_RW`
-- Final result in `sim.log`: `TOTAL ERRORS = 0` ✅
+- Final result in `sim.log`: `TOTAL ERRORS = 0` 
 
 ### Deliverables
 
