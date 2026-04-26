@@ -47,3 +47,12 @@ make clean     # wipe build artifacts
 - [x] Path on server: `/home/st18/HW4`
 - [x] Simulation log (`sim.log`) showing `TOTAL ERRORS = 0`
 - [x] Waveform screenshot (see `screenshots/` folder)
+---
+
+## Screenshots
+
+### Waveform (DVE)
+![Waveform](waveform.png)
+
+### Simulation log output
+![Simulation log](sim_log.png)
