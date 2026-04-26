@@ -1,0 +1,40 @@
+Command: /home/st18/HW4/./simv -l sim.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Apr 26 17:03 2026
+VCD+ Writer T-2022.06-SP2_Full64 Copyright (c) 1991-2022 by Synopsys Inc.
+================ HW4 TEST START ================
+[50000] GEN WRITE #0  addr=0xd7b9  data=0x6c  exp=0x06c
+[50000] GEN WRITE #1  addr=0xa307  data=0x14  exp=0x014
+[50000] GEN WRITE #2  addr=0x6b6b  data=0xa1  exp=0x1a1
+[50000] GEN WRITE #3  addr=0x4e56  data=0xe3  exp=0x1e3
+[50000] GEN WRITE #4  addr=0x4349  data=0xc8  exp=0x1c8
+[50000] GEN WRITE #5  addr=0x0997  data=0x7a  exp=0x17a
+[50000] GEN READ        addr=0x0997  exp=0x17a
+[50000] GEN READ        addr=0x4349  exp=0x1c8
+[50000] GEN READ        addr=0x4e56  exp=0x1e3
+[50000] GEN READ        addr=0x6b6b  exp=0x1a1
+[50000] GEN READ        addr=0xa307  exp=0x014
+[50000] GEN READ        addr=0xd7b9  exp=0x06c
+[950000] addr=0x0997  data_out=0x17a
+[950000] MATCH    at addr=0x0997 : data=0x17a
+[1050000] addr=0x4349  data_out=0x1c8
+[1050000] MATCH    at addr=0x4349 : data=0x1c8
+[1150000] addr=0x4e56  data_out=0x1e3
+[1150000] MATCH    at addr=0x4e56 : data=0x1e3
+[1250000] addr=0x6b6b  data_out=0x1a1
+[1250000] MATCH    at addr=0x6b6b : data=0x1a1
+[1350000] addr=0xa307  data_out=0x014
+[1350000] MATCH    at addr=0xa307 : data=0x014
+[1450000] addr=0xd7b9  data_out=0x06c
+[1450000] MATCH    at addr=0xd7b9 : data=0x06c
+--------------------------------------------------
+[1750000] TOTAL ERRORS = 0
+--------------------------------------------------
+================ HW4 TEST DONE  ================
+$finish called from file "test.sv", line 148.
+$finish at simulation time              1750000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1750000 ps
+CPU Time:      0.310 seconds;       Data structure size:   0.0Mb
+Sun Apr 26 17:03:43 2026

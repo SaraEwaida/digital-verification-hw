@@ -18,3 +18,7 @@ verdiLog/
 # OS
 .DS_Store
 Thumbs.db
+
+# Verdi auto-generated
+vc_hdrs.h
+verdi_config_file
